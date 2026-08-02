@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "prava": { "url": "https://mcp.pay.prava.space/mcp" },
+    "prava-docs": { "url": "https://docs.prava.space/mcp" },
+    "devfolio": { "url": "https://mcp.devfolio.co/mcp" }
+  }
+}
