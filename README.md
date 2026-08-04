@@ -3,7 +3,7 @@
 > **Autonomous Corporate Purchasing Powered by Agentic Mandates & Visa Single-Use Credentials.**  
 > An employee requests a purchase via text or web chat. CardGuard's deterministic policy engine evaluates limits, enforces WebAuthn passkey approval for high-value orders, and Prava mints a single-use virtual card locked to **one merchant, one amount, and one transaction**. A browser agent completes the checkout autonomously while keeping corporate payment credentials safe from exposure.
 
-🌐 **Live Demo Dashboard**: [https://cufflink-caregiver-twitter.ngrok-free.dev/dashboard](https://cufflink-caregiver-twitter.ngrok-free.dev/dashboard)  
+🌐 **Live Demo Dashboard**: [https://cardguard-yokr.onrender.com/dashboard](https://cardguard-yokr.onrender.com/dashboard)  
 🏆 **Built for the Agentic Commerce Hackathon** · **Tracks**: Visa Intelligent Commerce & Linq iMessage  
 
 ---
@@ -62,8 +62,8 @@ The core of CardGuard is a **Mandate**: a scoped, time-boxed, revocable grant of
 
 ## 🌐 Live Application & API Endpoints
 
-- **Live Dashboard**: [https://cufflink-caregiver-twitter.ngrok-free.dev/dashboard](https://cufflink-caregiver-twitter.ngrok-free.dev/dashboard)
-- **Health Check & Integration Status**: `GET https://cufflink-caregiver-twitter.ngrok-free.dev/ready`
+- **Live Dashboard**: [https://cardguard-yokr.onrender.com/dashboard](https://cardguard-yokr.onrender.com/dashboard)
+- **Health Check & Integration Status**: `GET https://cardguard-yokr.onrender.com/ready`
 - **Mandate API**: `GET /api/mandates`, `POST /api/mandates`, `POST /api/reset`
 
 ---
